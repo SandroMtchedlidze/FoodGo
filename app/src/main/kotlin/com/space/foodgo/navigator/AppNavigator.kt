@@ -12,6 +12,7 @@ import com.space.navigation.LocalGlobalNavigator
 import com.space.navigation.rememberNavigator
 import com.space.presentation.navigator.cartEntry
 import com.space.presentation.navigator.menuEntry
+import com.space.presentation.navigator.orderEntry
 
 @Composable
 fun MainActivity.FoodGoContainer() {
@@ -32,6 +33,7 @@ fun MainActivity.FoodGoContainer() {
             entryProvider = entryProvider {
                 menuEntry()
                 cartEntry()
+                orderEntry()
             },
         )
     }

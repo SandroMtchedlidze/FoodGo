@@ -1,13 +1,14 @@
-package com.space.presentation.vm
+package com.space.presentation.vm.cart
 
 import androidx.lifecycle.viewModelScope
 import com.space.domain.usecase.AddToCartUseCase
 import com.space.domain.usecase.DecrementFromCartUseCase
 import com.space.domain.usecase.ObserveCartUseCase
 import com.space.presentation.BaseVm
-import com.space.presentation.contract.CartEvent
-import com.space.presentation.contract.CartState
+import com.space.presentation.contract.cart.CartEvent
+import com.space.presentation.contract.cart.CartState
 import com.space.presentation.mapper.CartItemMapper
+import com.space.presentation.navigator.OrderScreenKey
 import com.space.ui.component.CartItemCardUi
 import kotlinx.coroutines.flow.launchIn
 import kotlinx.coroutines.flow.onEach
@@ -55,6 +56,6 @@ class CartVm(
     }
 
     private fun onPlaceOrder() {
-        // TODO: hook up when order placement is defined
+        globalNavigator { push(OrderScreenKey) }
     }
 }

@@ -3,4 +3,7 @@
     <string name="place_order">Place Order</string>
     <string name="total">Total</string>
     <string name="my_cart">My Cart</string>
+    <string name="preparing_your_order">Preparing your order</string>
+    <string name="estimated_delivery_time">Estimated delivery time</string>
+    <string name="min">min</string>
 </resources>

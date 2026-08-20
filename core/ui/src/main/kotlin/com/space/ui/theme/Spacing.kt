@@ -15,4 +15,5 @@ object Spacing {
     val spacing24 = Dimensions.dimension24
     val spacing36 = Dimensions.dimension36
     val spacing42 = Dimensions.dimension42
+    val spacing48 = Dimensions.dimension48
 }

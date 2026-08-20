@@ -1,4 +1,4 @@
-package com.space.presentation.screen
+package com.space.presentation.screen.cart
 
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
@@ -21,9 +21,9 @@ import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.font.FontWeight
 import com.space.feature.cart.presentation.R
 import com.space.presentation.BaseScreen
-import com.space.presentation.contract.CartEvent
-import com.space.presentation.contract.CartState
-import com.space.presentation.vm.CartVm
+import com.space.presentation.contract.cart.CartEvent
+import com.space.presentation.contract.cart.CartState
+import com.space.presentation.vm.cart.CartVm
 import com.space.ui.component.CartItemRow
 import com.space.ui.component.EmptyCartView
 import com.space.ui.component.PrimaryButton

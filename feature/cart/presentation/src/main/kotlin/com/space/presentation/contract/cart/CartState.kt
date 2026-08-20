@@ -1,4 +1,4 @@
-package com.space.presentation.contract
+package com.space.presentation.contract.cart
 
 import com.space.presentation.UiState
 import com.space.ui.component.CartItemCardUi

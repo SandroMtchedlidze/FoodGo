@@ -28,7 +28,7 @@ enableFeaturePreview("TYPESAFE_PROJECT_ACCESSORS")
 rootProject.name = "FoodGo"
 include(":app")
 
-includeAllModules("core", "feature")
+includeAllModules("core","feature")
 
 fun includeAllModules(vararg groupDirs: String) {
     val rootDir = settings.rootDir
@@ -41,3 +41,7 @@ fun includeAllModules(vararg groupDirs: String) {
             }
     }
 }
+include(":feature:menu:presentation")
+include(":feature:menu:api")
+include(":feature:cart:presentation")
+include(":feature:cart:api")

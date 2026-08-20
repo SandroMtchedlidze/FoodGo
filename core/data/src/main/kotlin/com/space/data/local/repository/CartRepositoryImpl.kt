@@ -11,16 +11,19 @@ class CartRepositoryImpl(
     private val dao: CartDao,
     private val mapper: CartItemMapper
 ) : CartRepository {
+    companion object {
+        private const val MAX_QUANTITY = 10
+    }
+
     override fun observeCart(): Flow<List<CartItem>> =
         dao.observeCartItems().map { entities -> entities.map { mapper.mapToDomain(it) } }
-
 
     override suspend fun addOrIncrement(item: CartItem) {
         val existing = dao.getItem(item.itemId)
         if (existing == null) {
             dao.addItem(mapper.mapToEntity(item))
-        } else {
-            dao.increment(item.itemId)
+        } else if (existing.quantity < MAX_QUANTITY) {
+            dao.increment(item.itemId, MAX_QUANTITY)
         }
     }
 

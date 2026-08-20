@@ -3,6 +3,7 @@ package com.space.ui.theme
 import androidx.compose.ui.unit.sp
 
 object TextSizing {
+    val size6 = 10.sp
     val size10 = 10.sp
     val size12 = 12.sp
     val size13 = 13.sp

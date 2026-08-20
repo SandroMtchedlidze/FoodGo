@@ -7,4 +7,5 @@ android {
 }
 dependencies{
     implementation(projects.feature.menu.api)
+    implementation(projects.feature.cart.api)
 }

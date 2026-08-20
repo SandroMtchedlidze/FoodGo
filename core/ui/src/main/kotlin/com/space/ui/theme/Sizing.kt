@@ -18,6 +18,8 @@ object Sizing {
     val size38 = Dimensions.dimension38
     val size42 = Dimensions.dimension42
     val size44 = Dimensions.dimension44
+    val size56 = Dimensions.dimension56
+    val size96 = Dimensions.dimension96
     val size120 = Dimensions.dimension120
     val size202 = Dimensions.dimension202
 }

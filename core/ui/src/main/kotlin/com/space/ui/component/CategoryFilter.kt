@@ -73,7 +73,7 @@ private fun FilterChipItem(
             .background(backgroundColor)
             .border(Sizing.size1, borderColor, Radius.Radius50)
             .clickable(onClick = onClick)
-            .padding(horizontal = Spacing.spacing12, vertical = Spacing.spacing6)
+            .padding(horizontal = Spacing.spacing16, vertical = Sizing.size2)
     ) {
         Text(
             text = label,

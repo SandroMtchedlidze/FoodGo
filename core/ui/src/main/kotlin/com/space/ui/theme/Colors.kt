@@ -14,6 +14,7 @@ object Colors {
     val Background = Color(0xFFF4F4E7)
     val ItemCountBackground = Color(0xFFB16060)
     val FilterTextUnselected = Color(0xFF9C875E)
+    val ButtonBackground = Color(0xFF3D7A83)
 
     // Neutrals & Text
     val TextPrimary = Color(0xFF1E2761)

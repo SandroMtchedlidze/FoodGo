@@ -29,6 +29,7 @@ import com.space.presentation.vm.MenuVm
 import com.space.ui.component.FoodFilterRow
 import com.space.ui.component.MenuItemGrid
 import com.space.ui.theme.FoodGoAppTheme.colors
+import com.space.ui.theme.FoodGoAppTheme.typo
 import com.space.ui.theme.Sizing
 import com.space.ui.theme.Spacing
 import com.space.ui.theme.TextSizing
@@ -79,10 +80,11 @@ private fun MenuTopBar(
     cartItemCount: Int,
     onCartClicked: () -> Unit
 ) {
+    Spacer(Modifier.height(Sizing.size20))
     Row(
         modifier = Modifier
             .fillMaxWidth()
-            .padding(horizontal = Spacing.spacing16, vertical = Spacing.spacing16),
+            .padding(horizontal = Spacing.spacing16),
         horizontalArrangement = Arrangement.SpaceBetween,
         verticalAlignment = Alignment.Top
     ) {
@@ -117,14 +119,14 @@ private fun CartIconWithBadge(
             .clickable(onClick = onClick)
             .padding(Spacing.spacing4)
     ) {
-        Icon(
-            painter = painterResource(R.drawable.cart),
-            contentDescription = "Cart",
-            tint = colors.textPrimary,
-            modifier = Modifier.size(Sizing.size28)
-        )
 
         if (count > 0) {
+            Icon(
+                painter = painterResource(R.drawable.cart),
+                contentDescription = null,
+                tint = colors.textPrimary,
+                modifier = Modifier.size(Sizing.size28)
+            )
             Box(
                 modifier = Modifier
                     .align(Alignment.TopEnd)
@@ -136,8 +138,7 @@ private fun CartIconWithBadge(
                 Text(
                     text = count.toString(),
                     color = colors.white,
-                    fontSize = TextSizing.size10,
-                    fontWeight = FontWeight.Bold
+                    style = typo.bodyMedium.copy(fontSize = TextSizing.size6)
                 )
             }
         }

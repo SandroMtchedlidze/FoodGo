@@ -9,6 +9,6 @@ data class CartItemEntity(
     @PrimaryKey val itemId: String,
     val name: String,
     val price: Double,
-    @DrawableRes val imageRes: Int?,
+    @DrawableRes val imageRes: Int,
     val quantity: Int
 )

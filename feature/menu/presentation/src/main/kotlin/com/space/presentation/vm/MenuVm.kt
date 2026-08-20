@@ -1,6 +1,7 @@
 package com.space.presentation.vm
 
 import androidx.lifecycle.viewModelScope
+import com.space.api.CartFeatureKey
 import com.space.domain.usecase.AddToCartUseCase
 import com.space.domain.usecase.ObserveCartUseCase
 import com.space.presentation.BaseVm
@@ -36,7 +37,10 @@ class MenuVm(
 
     override fun onEvent(event: MenuEvent) {
         when (event) {
-            is MenuEvent.OnCartClicked -> {}
+            is MenuEvent.OnCartClicked -> {
+                globalNavigator { push(CartFeatureKey) }
+            }
+
             is MenuEvent.OnAddClicked -> onAddClicked(event.item)
             is MenuEvent.OnFilterSelected -> onFilterSelected(event.filter)
         }

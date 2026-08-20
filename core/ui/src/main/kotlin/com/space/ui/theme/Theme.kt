@@ -26,7 +26,8 @@ data class FoodGoAppColors(
     val buttonTextUnselected: Color,
     val filterTextUnselected: Color,
     val background: Color,
-    val itemCountBackground: Color
+    val itemCountBackground: Color,
+    val buttonBackground: Color
 )
 
 val LightFoodGoColors = FoodGoAppColors(
@@ -46,7 +47,8 @@ val LightFoodGoColors = FoodGoAppColors(
     buttonTextUnselected = Colors.ButtonTextUnselected,
     filterTextUnselected = Colors.FilterTextUnselected,
     background = Colors.Background,
-    itemCountBackground = Colors.ItemCountBackground
+    itemCountBackground = Colors.ItemCountBackground,
+    buttonBackground = Colors.ButtonBackground
 )
 
 

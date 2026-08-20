@@ -10,6 +10,7 @@ import com.space.api.MenuFeatureKey
 import com.space.foodgo.MainActivity
 import com.space.navigation.LocalGlobalNavigator
 import com.space.navigation.rememberNavigator
+import com.space.presentation.navigator.cartEntry
 import com.space.presentation.navigator.menuEntry
 
 @Composable
@@ -30,6 +31,7 @@ fun MainActivity.FoodGoContainer() {
             },
             entryProvider = entryProvider {
                 menuEntry()
+                cartEntry()
             },
         )
     }

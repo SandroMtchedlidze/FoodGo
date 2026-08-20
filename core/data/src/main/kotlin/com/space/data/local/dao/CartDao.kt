@@ -17,8 +17,9 @@ interface CartDao {
     @Insert
     suspend fun addItem(item: CartItemEntity)
 
-    @Query("UPDATE cart_items SET quantity = quantity + 1 WHERE itemId =:itemId ")
-    suspend fun increment(itemId: String)
+    @Query("UPDATE cart_items SET quantity = quantity + 1 WHERE itemId =:itemId " +
+            "AND quantity < :maxQuantity")
+    suspend fun increment(itemId: String, maxQuantity:Int)
 
     @Query("UPDATE cart_items SET quantity = quantity - 1 WHERE itemId =:itemId ")
     suspend fun decrement(itemId: String)

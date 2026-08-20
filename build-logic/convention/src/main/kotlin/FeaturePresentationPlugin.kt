@@ -14,7 +14,7 @@ class FeaturePresentationPlugin : Plugin<Project> {
             pluginManager.apply("io.insert-koin.compiler.plugin")
 
             dependencies {
-                //  implementationModule(CORE_DOMAIN_MODULE)
+                implementationModule(CORE_DOMAIN_MODULE)
                 implementationModule(CORE_UI_MODULE)
                 implementationModule(CORE_NAVIGATION_MODULE)
                 implementationModule(CORE_PRESENTATION_MODULE)

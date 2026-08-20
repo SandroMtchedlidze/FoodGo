@@ -15,6 +15,7 @@ object Dimensions {
     val dimension18 = 18.dp
     val dimension20 = 20.dp
     val dimension22 = 22.dp
+    val dimension24 = 24.dp
     val dimension26 = 26.dp
     val dimension28 = 28.dp
     val dimension32 = 32.dp
@@ -26,4 +27,5 @@ object Dimensions {
     val dimension48 = 48.dp
     val dimension50 = 50.dp
     val dimension56 = 56.dp
+    val dimension120 = 120.dp
 }

@@ -7,6 +7,13 @@ object Colors {
     val BadgeRed = Color(0xFFE24B4A)
     val AddedGreenText = Color(0xFF2D9D78)
     val AddedGreenBg = Color(0xFFE6F4EA)
+    val BackgroundSecondary = Color(0xFFEBDEC8)
+    val DarkBackground = Color(0xFF9C875E)
+    val ButtonTextSelected = Color(0xFF463A24)
+    val ButtonTextUnselected = Color(0xFFF4F4E7)
+    val Background = Color(0xFFF4F4E7)
+    val ItemCountBackground = Color(0xFFB16060)
+    val FilterTextUnselected = Color(0xFF9C875E)
 
     // Neutrals & Text
     val TextPrimary = Color(0xFF1E2761)

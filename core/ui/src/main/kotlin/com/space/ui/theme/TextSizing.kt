@@ -10,5 +10,6 @@ object TextSizing {
     val size16 = 16.sp
     val size18 = 18.sp
     val size20 = 20.sp
+    val size24 = 24.sp
     val size26 = 26.sp
 }

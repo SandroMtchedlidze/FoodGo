@@ -41,7 +41,7 @@ fun FoodFilterRow(
     LazyRow(
         modifier = modifier,
         contentPadding = PaddingValues(horizontal = Spacing.spacing16),
-        horizontalArrangement = Arrangement.spacedBy(Spacing.spacing8)
+        horizontalArrangement = Arrangement.spacedBy(Spacing.spacing24)
     ) {
         items(FoodFilter.entries) { filter ->
             FilterChipItem(
@@ -60,12 +60,12 @@ private fun FilterChipItem(
     onClick: () -> Unit
 ) {
     val textColor by animateColorAsState(
-        targetValue = if (isSelected) colors.white else colors.textSecondary
+        targetValue = if (isSelected) colors.buttonTextUnselected else colors.filterTextUnselected
     )
     val backgroundColor by animateColorAsState(
-        targetValue = if (isSelected) colors.primaryBlue else colors.white
+        targetValue = if (isSelected) colors.darkBackground else Color.Transparent
     )
-    val borderColor = if (isSelected) Color.Transparent else colors.textSecondary
+    val borderColor = if (isSelected) Color.Transparent else colors.filterTextUnselected
 
     Box(
         modifier = Modifier

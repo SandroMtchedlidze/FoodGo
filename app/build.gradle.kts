@@ -27,4 +27,6 @@ dependencies {
     // modules
     implementation(projects.core.data)
     implementation(projects.core.ui)
+    implementation(projects.feature.menu.presentation)
+    implementation(projects.feature.menu.api)
 }

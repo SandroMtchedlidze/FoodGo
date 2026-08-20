@@ -1,6 +1,5 @@
 package com.space.presentation
 
-
 import androidx.lifecycle.ViewModel
 import com.space.navigation.FeatureNavigationHelper
 import com.space.navigation.FlowNavigationHelper
@@ -16,7 +15,7 @@ import kotlinx.coroutines.flow.update
 interface UiEvent
 interface UiState
 
-abstract class BaseVM<State : UiState, Event : UiEvent>(
+abstract class BaseVm<State : UiState, Event : UiEvent>(
     initialState: State
 ) : ViewModel() {
     private val _state = MutableStateFlow(initialState)

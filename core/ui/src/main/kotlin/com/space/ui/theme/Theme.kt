@@ -14,13 +14,19 @@ data class FoodGoAppColors(
     val badgeRed: Color,
     val addedGreenText: Color,
     val addedGreenBg: Color,
-
+    val backgroundSecondary: Color,
     val textPrimary: Color,
     val textSecondary: Color,
     val bgScreen: Color,
     val cardBg: Color,
     val borderNeutral: Color,
-    val white: Color
+    val white: Color,
+    val darkBackground: Color,
+    val buttonTextSelected: Color,
+    val buttonTextUnselected: Color,
+    val filterTextUnselected: Color,
+    val background: Color,
+    val itemCountBackground: Color
 )
 
 val LightFoodGoColors = FoodGoAppColors(
@@ -33,7 +39,14 @@ val LightFoodGoColors = FoodGoAppColors(
     bgScreen = Colors.BgScreen,
     cardBg = Colors.CardBg,
     borderNeutral = Colors.BorderNeutral,
-    white = Colors.White
+    white = Colors.White,
+    backgroundSecondary = Colors.BackgroundSecondary,
+    darkBackground = Colors.DarkBackground,
+    buttonTextSelected = Colors.ButtonTextSelected,
+    buttonTextUnselected = Colors.ButtonTextUnselected,
+    filterTextUnselected = Colors.FilterTextUnselected,
+    background = Colors.Background,
+    itemCountBackground = Colors.ItemCountBackground
 )
 
 

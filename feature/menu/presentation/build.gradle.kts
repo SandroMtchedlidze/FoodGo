@@ -5,3 +5,6 @@ plugins {
 android {
     namespace = "com.space.feature.menu.presentation"
 }
+dependencies{
+    implementation(projects.feature.menu.api)
+}

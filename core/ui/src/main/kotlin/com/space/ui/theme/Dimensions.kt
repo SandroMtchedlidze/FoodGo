@@ -28,4 +28,5 @@ object Dimensions {
     val dimension50 = 50.dp
     val dimension56 = 56.dp
     val dimension120 = 120.dp
+    val dimension202 = 202.dp
 }

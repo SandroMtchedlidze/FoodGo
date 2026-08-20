@@ -41,7 +41,7 @@ fun FoodFilterRow(
     LazyRow(
         modifier = modifier,
         contentPadding = PaddingValues(horizontal = Spacing.spacing16),
-        horizontalArrangement = Arrangement.spacedBy(Spacing.spacing24)
+        horizontalArrangement = Arrangement.spacedBy(Spacing.spacing16)
     ) {
         items(FoodFilter.entries) { filter ->
             FilterChipItem(
@@ -73,12 +73,12 @@ private fun FilterChipItem(
             .background(backgroundColor)
             .border(Sizing.size1, borderColor, Radius.Radius50)
             .clickable(onClick = onClick)
-            .padding(horizontal = Spacing.spacing20, vertical = Spacing.spacing10)
+            .padding(horizontal = Spacing.spacing12, vertical = Spacing.spacing6)
     ) {
         Text(
             text = label,
             color = textColor,
-            fontSize = TextSizing.size14,
+            fontSize = TextSizing.size12,
             fontWeight = if (isSelected) FontWeight.SemiBold else FontWeight.Normal
         )
     }

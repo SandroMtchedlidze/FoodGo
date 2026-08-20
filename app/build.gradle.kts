@@ -23,10 +23,10 @@ android {
 dependencies {
     implementation(libs.kotlinx.serialization.json)
     implementation(libs.bundles.koin)
-
+    implementation(projects.feature.menu.presentation)
+    implementation(projects.feature.menu.api)
     // modules
     implementation(projects.core.data)
     implementation(projects.core.ui)
-    implementation(projects.feature.menu.presentation)
-    implementation(projects.feature.menu.api)
+    implementation(projects.core.navigation)
 }

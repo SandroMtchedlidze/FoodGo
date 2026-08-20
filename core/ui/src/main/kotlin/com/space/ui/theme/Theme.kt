@@ -1,4 +1,4 @@
-package com.space.ui
+package com.space.ui.theme
 
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.runtime.Composable
@@ -20,6 +20,7 @@ data class FoodGoAppColors(
     val bgScreen: Color,
     val cardBg: Color,
     val borderNeutral: Color,
+    val white: Color
 )
 
 val LightFoodGoColors = FoodGoAppColors(
@@ -31,7 +32,8 @@ val LightFoodGoColors = FoodGoAppColors(
     textSecondary = Colors.TextSecondary,
     bgScreen = Colors.BgScreen,
     cardBg = Colors.CardBg,
-    borderNeutral = Colors.BorderNeutral
+    borderNeutral = Colors.BorderNeutral,
+    white = Colors.White
 )
 
 

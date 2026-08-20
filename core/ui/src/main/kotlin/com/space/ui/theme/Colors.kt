@@ -1,4 +1,4 @@
-package com.space.ui
+package com.space.ui.theme
 
 import androidx.compose.ui.graphics.Color
 
@@ -14,4 +14,5 @@ object Colors {
     val BgScreen = Color(0xFFF3F4F6)
     val CardBg = Color(0xFFFFFFFF)
     val BorderNeutral = Color(0xFFE5E7EB)
+    val White = Color((0xFFFFFFFF))
 }

@@ -1,4 +1,4 @@
-package com.space.ui
+package com.space.ui.theme
 
 object Spacing {
     val spacing2 = Dimensions.dimension02

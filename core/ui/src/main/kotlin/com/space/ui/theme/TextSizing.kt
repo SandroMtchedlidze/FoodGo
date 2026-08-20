@@ -1,4 +1,4 @@
-package com.space.ui
+package com.space.ui.theme
 
 import androidx.compose.ui.unit.sp
 

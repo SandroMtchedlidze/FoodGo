@@ -1,4 +1,4 @@
-package com.space.ui
+package com.space.ui.theme
 
 import androidx.compose.ui.unit.dp
 
@@ -24,5 +24,6 @@ object Dimensions {
     val dimension42 = 42.dp
     val dimension44 = 44.dp
     val dimension48 = 48.dp
+    val dimension50 = 50.dp
     val dimension56 = 56.dp
 }

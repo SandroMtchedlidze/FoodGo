@@ -1,4 +1,4 @@
-package com.space.ui
+package com.space.ui.theme
 
 object Sizing {
     val size1 = Dimensions.dimension01

@@ -41,7 +41,3 @@ fun includeAllModules(vararg groupDirs: String) {
             }
     }
 }
-include(":feature:menu:presentation")
-include(":feature:menu:api")
-include(":feature:cart:presentation")
-include(":feature:cart:api")

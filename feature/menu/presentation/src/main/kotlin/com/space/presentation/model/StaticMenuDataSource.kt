@@ -35,12 +35,30 @@ object StaticMenuDataSource {
             isInCart = false
         ),
         MenuItemUiModel(
-            id = "coca_cola",
+            id = "coca_cola2",
             name = "Coca Cola",
             description = "330ml can",
             price = 3.00,
             imageRes = R.drawable.drink,
             type = FoodFilter.DRINKS,
+            isInCart = false
+        ),
+        MenuItemUiModel(
+            id = "coca_cola1",
+            name = "Coca Cola",
+            description = "330ml can",
+            price = 3.00,
+            imageRes = R.drawable.drink,
+            type = FoodFilter.DRINKS,
+            isInCart = false
+        ),
+        MenuItemUiModel(
+            id = "caesar_salad1",
+            name = "Caesar Salad",
+            description = "Romaine, croutons, parmesan",
+            price = 10.00,
+            imageRes = R.drawable.salad,
+            type = FoodFilter.SALADS,
             isInCart = false
         )
     )

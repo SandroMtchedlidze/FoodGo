@@ -135,6 +135,4 @@ data class CartItemCardUi(
     val price: Double,
     val imageRes: Int,
     val quantity: Int
-) {
-    val subtotal: Double get() = price * quantity
-}
+)
